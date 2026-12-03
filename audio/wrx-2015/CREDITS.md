@@ -7,3 +7,4 @@ All source recordings below are offered under [CC0 1.0](https://creativecommons.
 - `turbo_release_candidate.wav` from EwanPenman11’s drive-by recording. Edited from the public MP3 preview, downmixed to mono, faded, and peak-adjusted. Audition this cut before enabling it. [Turbo Spooling and Blow Off](https://freesound.org/people/EwanPenman11/sounds/659544/)
 - `pop_1.wav` through `pop_3.wav`: exhaust pops synthesized for this pack (filtered noise burst plus a low thump). Not recordings.
 - `turbo_spool_loop.wav`, `turbo_spool_soft.wav` and `turbo_blowoff.wav`: synthesized for this pack (filtered noise, plus a faint whistle in the spool loop). Not recordings.
+- `horn_loop.wav`: a two-note car horn synthesized for this pack (420 Hz and 525 Hz reed tones, looping). Not a recording.
