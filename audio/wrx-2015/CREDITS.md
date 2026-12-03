@@ -6,3 +6,4 @@ All source recordings below are offered under [CC0 1.0](https://creativecommons.
 - `wrx_idle_loop.wav` and `wrx_rev_blip.wav` from ulose2piranha’s recording of a modified 2003 Subaru Impreza WRX. Edited from the public MP3 preview, downmixed to mono, and peak-adjusted. The idle uses a crossfade at the loop seam. [WRX – Exhaust sounds](https://freesound.org/people/ulose2piranha/sounds/273334/)
 - `turbo_release_candidate.wav` from EwanPenman11’s drive-by recording. Edited from the public MP3 preview, downmixed to mono, faded, and peak-adjusted. Audition this cut before enabling it. [Turbo Spooling and Blow Off](https://freesound.org/people/EwanPenman11/sounds/659544/)
 - `pop_1.wav` through `pop_3.wav`: exhaust pops synthesized for this pack (filtered noise burst plus a low thump). Not recordings.
+- `turbo_spool_loop.wav` and `turbo_blowoff.wav`: synthesized for this pack (filtered noise, plus a faint whistle in the spool loop). Not recordings.
