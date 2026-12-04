@@ -9,3 +9,4 @@ All source recordings below are offered under [CC0 1.0](https://creativecommons.
 - `turbo_spool_loop.wav`, `turbo_spool_soft.wav` and `turbo_blowoff.wav`: synthesized for this pack (filtered noise, plus a faint whistle in the spool loop). Not recordings.
 - `horn_loop.wav`: a two-note car horn synthesized for this pack (420 Hz and 525 Hz reed tones, looping). Not a recording.
 - `burble_1.wav` through `burble_5.wav`: exhaust overrun burbles synthesized for this pack (short trains of low exhaust pulses that swell and die away, with a little rasp). Not recordings.
+- `crackle_1.wav` through `crackle_6.wav`: exhaust overrun crackles synthesized for this pack (hard-edged, unpitched noise bursts with a short knock and a few stray snaps). Not recordings. These replaced the burbles in the chip.
